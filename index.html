@@ -4,7 +4,7 @@
 <meta name="theme-color" content="#0e9f7e">
 <meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes">
 <link rel="manifest" href="manifest.json"><link rel="icon" href="icon.svg"><link rel="apple-touch-icon" href="icon-192.png">
-<title>MiScanner</title>
+<title>DocuFlow</title>
 <style>
 :root{--bg:#f4f6fb;--card:#ffffff;--tx:#172033;--mu:#6b7489;--ac:#0e9f7e;--ac2:#2563eb;--acs:#0e9f7e1f;--bd:#e4e8f1;--ic:#eef1f7;--sh:0 1px 2px #1720330d,0 4px 14px #17203312;--grad:linear-gradient(135deg,#0e9f7e 0%,#0b8bb5 55%,#2563eb 100%);--danger:#e0453a;color-scheme:light}
 :root[data-theme="dark"]{--bg:#0f141c;--card:#18202b;--tx:#e9eef6;--mu:#8e9ab0;--ac:#2fd0a6;--ac2:#5b8cff;--acs:#2fd0a62a;--bd:#263142;--ic:#222c3a;--sh:0 1px 2px #0006,0 6px 18px #0005;--grad:linear-gradient(135deg,#0b7a62 0%,#0a6d90 55%,#1d4ed8 100%);color-scheme:dark}
@@ -22,7 +22,7 @@ h2{margin:6px 0 14px;font-size:22px;font-weight:750;letter-spacing:-.3px}
 .hero:after{content:"";position:absolute;right:-40px;top:-50px;width:170px;height:170px;border-radius:50%;background:#ffffff1a}
 .hero:before{content:"";position:absolute;right:40px;bottom:-70px;width:120px;height:120px;border-radius:50%;background:#ffffff12}
 .hero .hi{display:flex;align-items:center;gap:10px;margin-bottom:14px;position:relative;z-index:1}
-.hero .logo{width:40px;height:40px;border-radius:12px;background:#ffffff26;display:flex;align-items:center;justify-content:center;font-size:20px;backdrop-filter:blur(4px)}
+.hero .logo{width:40px;height:40px;border-radius:12px;background:#ffffff26;display:flex;align-items:center;justify-content:center;font-size:20px;backdrop-filter:blur(4px);overflow:hidden}.logo img{width:100%;height:100%;display:block}
 .hero b{font-size:20px;font-weight:800;letter-spacing:-.3px;display:block}.hero small{opacity:.85;font-size:13px}
 #q{width:100%;background:#ffffffee;border:0;border-radius:14px;padding:14px 16px;font-size:16px;color:#172033;position:relative;z-index:1;box-shadow:0 4px 14px #0002;outline:none}
 #q::placeholder{color:#6b7489}
@@ -133,7 +133,7 @@ select,input[type=text],input[type=number]{background:var(--card);color:var(--tx
 </style></head><body>
 
 <section id="v-home">
- <div class="hero"><div class="hi"><span class="logo">📄</span><div><small id="greet">Hola 👋</small><b>MiScanner</b></div></div><input id="q" type="search" placeholder="🔍  Buscar en tus documentos"></div>
+ <div class="hero"><div class="hi"><span class="logo"><img src="icon.svg" alt=""></span><div><small id="greet">Hola 👋</small><b>DocuFlow</b></div></div><input id="q" type="search" placeholder="🔍  Buscar en tus documentos"></div>
  <div class="qa">
   <button data-q="scan"><i>📷</i>Escanear</button>
   <button data-q="file"><i>📥</i>Abrir archivo</button>
@@ -160,7 +160,7 @@ select,input[type=text],input[type=number]{background:var(--card);color:var(--tx
  <div class="card"><b><span class="tag" style="--c:#d9f5ec">✏️</span>Editar un PDF</b><p class="mu">Abre cualquier PDF y toca <b>✏️</b> para escribir texto, resaltar, dibujar, tapar o firmar. Con <b>⋯ → Organizar páginas</b> puedes rotar, mover, borrar o agregar páginas.</p></div>
  <div class="card"><b><span class="tag" style="--c:#dde9ff">📝</span>Crear documentos</b><p class="mu">Desde Inicio: <b>Nuevo Word</b> o <b>Nuevo Excel</b>. Se guardan aquí y se descargan como .docx, .xlsx o PDF.</p></div>
  <div class="card"><b><span class="tag" style="--c:#ece2ff">🎨</span>Apariencia</b><div class="seg" id="theme"><button data-th="auto">Automático</button><button data-th="light">☀️ Claro</button><button data-th="dark">🌙 Oscuro</button></div></div>
- <div class="card"><b><span class="tag" style="--c:#ffe9d6">📲</span>Instalar como app</b><p class="mu" id="insttxt">En Chrome del celular: menú ⋮ → <b>Instalar app</b> (o "Agregar a pantalla de inicio").</p><button class="btn p hide" id="instb">📲 Instalar MiScanner</button></div>
+ <div class="card"><b><span class="tag" style="--c:#ffe9d6">📲</span>Instalar como app</b><p class="mu" id="insttxt">En Chrome del celular: menú ⋮ → <b>Instalar app</b> (o "Agregar a pantalla de inicio").</p><button class="btn p hide" id="instb">📲 Instalar DocuFlow</button></div>
 </section>
 
 <section id="v-scan" class="hide">
@@ -1052,7 +1052,7 @@ $('xd').onclick=async()=>{
 let instEv=null;
 addEventListener('beforeinstallprompt',e=>{e.preventDefault();instEv=e;$('instb').classList.remove('hide')});
 $('instb').onclick=async()=>{if(!instEv)return;instEv.prompt();await instEv.userChoice;instEv=null;$('instb').classList.add('hide')};
-if(matchMedia('(display-mode: standalone)').matches)$('insttxt').textContent='✅ Ya estás usando MiScanner como app.';
+if(matchMedia('(display-mode: standalone)').matches)$('insttxt').textContent='✅ Ya estás usando DocuFlow como app.';
 if('serviceWorker' in navigator&&/^https?:/.test(location.protocol))navigator.serviceWorker.register('sw.js').catch(()=>{});
 
 go('home');init();

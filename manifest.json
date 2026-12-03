@@ -1,6 +1,6 @@
 {
-  "name": "MiScanner - Escáner y documentos",
-  "short_name": "MiScanner",
+  "name": "DocuFlow: PDF, Word y Excel",
+  "short_name": "DocuFlow",
   "description": "Escanea, lee y edita PDF, Word y Excel desde el celular.",
   "lang": "es",
   "start_url": "./",
