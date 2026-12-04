@@ -87,17 +87,34 @@ nav button.on{color:var(--ac)}nav button.on span{background:var(--acs)}
 #camv{position:fixed;inset:0;z-index:24;background:#000;color:#fff}#camv.hide{display:none}
 #cvid,#cov{position:absolute;inset:0;width:100%;height:100%}#cvid{object-fit:contain}
 #cflashfx{position:absolute;inset:0;background:#fff;opacity:0;pointer-events:none}#cflashfx.go{animation:cfx .35s}@keyframes cfx{0%{opacity:.85}100%{opacity:0}}
-.camtop{position:absolute;top:0;left:0;right:0;display:flex;justify-content:space-between;padding:14px;background:linear-gradient(#000a,#0000)}
-.camtop button{width:44px;height:44px;border-radius:50%;border:0;background:#ffffff26;color:#fff;font-size:20px}#cflash.on{background:#facc15;color:#000}
-#chint{position:absolute;top:76px;left:50%;transform:translateX(-50%);background:#000a;padding:8px 14px;border-radius:20px;font-size:13px;white-space:nowrap}
-.cambot{position:absolute;left:0;right:0;bottom:0;padding:12px 16px 22px;background:linear-gradient(#0000,#000c 30%)}
-#cmodes{display:flex;justify-content:center;gap:4px;margin:0 auto 14px;background:#ffffff1f;border-radius:20px;padding:4px;width:max-content}
+.camtop{position:absolute;top:0;left:0;right:0;display:flex;align-items:center;gap:6px;padding:12px 10px;background:linear-gradient(#000a,#0000);z-index:2}.camtop span{flex:1}
+.camtop button{width:44px;height:44px;border-radius:50%;border:0;background:none;color:#fff;font-size:21px}.camtop button.on{background:#ffffff33}#cflash.on{background:#facc15;color:#000}#cflash.off{opacity:.35}
+#chint{position:absolute;top:72px;left:50%;transform:translateX(-50%);background:#000a;padding:8px 14px;border-radius:20px;font-size:13px;white-space:nowrap;z-index:1}
+#cgrid{position:absolute;inset:0;pointer-events:none}#cgrid i{position:absolute;background:#ffffff59}
+#cgrid i:nth-child(1),#cgrid i:nth-child(2){top:0;bottom:0;width:1px}#cgrid i:nth-child(1){left:33.3%}#cgrid i:nth-child(2){left:66.6%}
+#cgrid i:nth-child(3),#cgrid i:nth-child(4){left:0;right:0;height:1px}#cgrid i:nth-child(3){top:33.3%}#cgrid i:nth-child(4){top:66.6%}
+#cidframe{position:absolute;left:8%;right:8%;top:50%;transform:translateY(-62%);aspect-ratio:85.6/54;border:3px dashed #ffffffcc;border-radius:16px;pointer-events:none;box-shadow:0 0 0 2000px #0006}
+#clevel{position:absolute;left:50%;top:44%;width:70px;height:70px;margin:-35px 0 0 -35px;border:2px solid #fff9;border-radius:50%;pointer-events:none}
+#clevel span{position:absolute;left:50%;top:50%;width:16px;height:16px;margin:-8px 0 0 -8px;border-radius:50%;background:#fff;transition:transform .15s}#clevel.ok{border-color:#4ade80}#clevel.ok span{background:#4ade80}
+#cset{position:absolute;left:14px;right:14px;top:16%;z-index:3;background:#0b0b14f2;border-radius:20px;padding:16px 18px 8px;box-shadow:0 12px 40px #000c}#cset.hide{display:none}
+.csh{display:flex;align-items:center;justify-content:space-between;margin-bottom:6px}.csh b{font-size:21px;font-weight:600}.csh button{width:40px;height:40px;border-radius:50%;border:0;background:#ffffff26;color:#fff;font-size:17px}
+.csr{display:flex;align-items:center;justify-content:space-between;padding:10px 0;font-size:16px;cursor:pointer}.csr small{display:block;color:#a5b4fc;font-size:15px;margin-top:3px}
+.sw{width:44px;height:24px;border-radius:12px;background:#ffffff40;position:relative;transition:background .2s;flex:0 0 auto}.sw:after{content:"";position:absolute;top:2px;left:2px;width:20px;height:20px;border-radius:50%;background:#eee;transition:left .2s}
+.sw.on{background:#6366f1}.sw.on:after{left:22px;background:#fff}
+.cso{display:flex;gap:6px}.cso button{width:42px;height:42px;border-radius:50%;border:0;background:none;color:#fff;font-size:20px}.cso button.on{background:#6366f1}
+#csmore{display:block;width:100%;border:0;border-top:1px solid #ffffff22;background:none;color:#a5b4fc;font-size:16px;padding:14px 0 8px;margin-top:4px}
+.cambot{position:absolute;left:0;right:0;bottom:0;padding:10px 10px 18px;background:linear-gradient(#0000,#000d 25%)}
+.cpre{position:relative;display:flex;justify-content:center;margin-bottom:10px}
+#cmodes{display:flex;gap:4px;background:#ffffff1f;border-radius:20px;padding:4px}
 #cmodes button{border:0;background:none;color:#fff;padding:8px 18px;border-radius:16px;font-size:14px}#cmodes button.on{background:#ffffff40;font-weight:700}
-.camrow{display:flex;align-items:center;justify-content:space-between}
-.cside{width:80px;display:flex;flex-direction:column;align-items:center;gap:4px;border:0;background:none;color:#fff;font-size:12px}.cside i{font-style:normal;font-size:26px}
-#cshot{width:76px;height:76px;border-radius:50%;border:5px solid #a5b4fc;background:#fff;box-shadow:0 0 0 4px #0006 inset}#cshot:active{transform:scale(.92)}
-#cthumb{width:46px;height:60px;object-fit:cover;border-radius:6px;border:2px solid #fff;background:#fff}
+.cthumbw{position:absolute;right:6px;bottom:-4px;display:flex;align-items:center;gap:6px}
+#cthumb{width:38px;height:50px;object-fit:cover;border-radius:6px;border:2px solid #fff;background:#fff}
 #cdone{border:0;background:var(--grad);color:#fff;border-radius:12px;padding:6px 8px;font-size:12px;font-weight:700;visibility:hidden}
+#ckinds{display:flex;justify-content:center;gap:22px;margin:4px 0 12px}#ckinds button{border:0;background:none;color:#fffb;font-size:15px;padding:4px 2px;position:relative}
+#ckinds button.on{color:#a5b4fc;font-weight:700}#ckinds button.on:after{content:"";position:absolute;left:30%;right:30%;top:-8px;height:3px;border-radius:2px;background:#a5b4fc}
+.camrow{display:flex;align-items:center;justify-content:space-around}
+.cside{width:76px;display:flex;flex-direction:column;align-items:center;gap:4px;border:0;background:none;color:#fff;font-size:11px;line-height:1.2;text-align:center}.cside i{font-style:normal;font-size:24px}
+#cshot{width:76px;height:76px;flex:0 0 76px;border-radius:50%;border:5px solid #818cf8;background:#fff;box-shadow:0 0 0 4px #0006 inset}#cshot:active{transform:scale(.92)}
 #crop{position:fixed;inset:0;z-index:25;background:#0b1220;display:flex;flex-direction:column;color:#fff;touch-action:none}
 .ctop,.cbot{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:10px 12px}
 .ctop button{background:#ffffff1f;color:#fff;border:0;border-radius:12px;width:42px;height:42px;font-size:18px}.ctop span{width:42px}
@@ -271,11 +288,13 @@ select,input[type=text],input[type=number]{background:var(--card);color:var(--tx
  <div id="rfl"></div>
  <div class="rbar"><button id="rretake"><i>📷</i>Volver a tomar</button><button id="rrot"><i>↺</i>Girar</button><button id="rcrop"><i>✂️</i>Recortar</button><button id="rdel"><i>🗑️</i>Borrar</button><button id="rok" aria-label="Guardar PDF">✓</button></div></div>
 <div id="camv" class="hide"><video id="cvid" playsinline muted></video><canvas id="cov"></canvas><div id="cflashfx"></div>
- <div class="camtop"><button id="cclose">✕</button><button id="cflash" title="Flash">⚡</button></div>
+ <div id="cgrid" class="hide"><i></i><i></i><i></i><i></i></div><div id="cidframe" class="hide"></div><div id="clevel" class="hide"><span></span></div>
+ <div class="camtop"><button id="cclose" aria-label="Cerrar">✕</button><span></span><button id="cflash" aria-label="Flash">⚡</button><button id="cfx" aria-label="Filtro">✨</button><button id="cid" aria-label="Modo cédula">🪪</button><button id="cmore" aria-label="Ajustes">⋯</button></div>
  <div id="chint">Buscando la hoja…</div>
- <div class="cambot"><div id="cmodes"><button data-m="one">Individual</button><button data-m="batch">Lote</button></div>
-  <div class="camrow"><button id="cgal" class="cside"><i>🖼️</i>Galería</button><button id="cshot" aria-label="Tomar foto"></button>
-  <div class="cside"><img id="cthumb" alt="" style="visibility:hidden"><button id="cdone"></button></div></div></div></div>
+ <div id="cset" class="hide"><div class="csh"><b>⚙️ Ajustes</b><button id="csx" aria-label="Cerrar ajustes">✕</button></div><div id="csrows"></div><button id="csmore">Filtro de las fotos nuevas</button></div>
+ <div class="cambot"><div class="cpre"><div id="cmodes"><button data-m="one">Individual</button><button data-m="batch">Lote</button></div><div class="cthumbw"><img id="cthumb" alt="" style="visibility:hidden"><button id="cdone"></button></div></div>
+  <div id="ckinds"><button data-k="id">Cédula</button><button data-k="scan">Escanear</button><button data-k="sign">Firmar</button></div>
+  <div class="camrow"><button id="ctools" class="cside"><i>▦</i>Herramientas</button><button id="cshot" aria-label="Tomar foto"></button><button id="cgal" class="cside"><i>🖼️</i>Importar imágenes</button><button id="cfile" class="cside"><i>📥</i>Importar archivos</button></div></div></div>
 <div id="crop" class="hide"><div class="ctop"><button id="cx">✕</button><b>Ajusta los bordes</b><span></span></div>
  <div id="cstage"><canvas id="ccv"></canvas><svg id="csvg"></svg><canvas id="cloupe" width="120" height="120"></canvas></div>
  <div class="cbot"><button id="cfull">⛶ Toda</button><button id="cauto">✨ Auto</button><button id="cok">Listo ✓</button></div></div>
@@ -438,7 +457,7 @@ async function importFile(f){
 
 // ---------- Escaneo ----------
 let pages=[];
-function newScan(id){idMode=id;pages=[];$('nm').value=(id?'Cédula ':'Escaneo ')+today();$('idn').textContent=id?'Agrega frente y reverso: irán en una sola hoja.':'';draw();go('scan')}
+function newScan(id){idMode=id;pages=[];CAM.sign=false;$('nm').value=(id?'Cédula ':'Escaneo ')+today();$('idn').textContent=id?'Agrega frente y reverso: irán en una sola hoja.':'';draw();go('scan')}
 $('sb').onclick=()=>go('home');
 const load=f=>new Promise((r,j)=>{const i=new Image();i.onload=()=>r(i);i.onerror=j;i.src=typeof f==='string'?f:URL.createObjectURL(f)});
 const tick=()=>new Promise(r=>setTimeout(r,30));
@@ -597,7 +616,7 @@ function cropEdit(p){return new Promise(done=>{
 
 async function prep(p){p.warp=isFull(p.q,p.src)?null:warp(p.src,p.q)}
 // Agrega una foto: detecta la hoja, deja ajustar (si edit) y la endereza.
-async function addSrc(src,edit){const p={src,rot:0,flt:$('flt').value};p.auto=detectQuad(src);p.q=p.auto||fullQ(src);
+async function addSrc(src,edit,crop=true){const p={src,rot:0,flt:$('flt').value};p.auto=crop?detectQuad(src):null;p.q=p.auto||fullQ(src);
  if(edit){if(!(await cropEdit(p)))return false;toast('Enderezando…',60000);await tick()}
  await prep(p);pages.push(p);return true}
 async function add(files){
@@ -608,41 +627,87 @@ async function add(files){
 $('cam').onchange=e=>{const f=[...e.target.files];e.target.value='';add(f)};
 $('gal').onchange=e=>{const f=[...e.target.files];e.target.value='';add(f)};
 // ---------- Cámara dentro de la app (estilo escáner) ----------
-const CAM={stream:null,mode:'one',timer:0,q:null,busy:false,n:0,at:null,old:null};
+const CAM={stream:null,mode:'one',kind:'scan',timer:0,q:null,busy:false,n:0,at:null,old:null,stable:0,cool:0,sign:false};
+// Ajustes de la cámara (se recuerdan en el teléfono).
+const CSET=Object.assign({auto:false,orient:'auto',grid:false,sound:false,level:false,crop:true},(()=>{try{return JSON.parse(localStorage.getItem('dfcam'))||{}}catch(e){return{}}})());
+const saveCset=()=>{try{localStorage.setItem('dfcam',JSON.stringify(CSET))}catch(e){}};
 const camBack=()=>{if(CAM.old){pages.splice(CAM.at,0,CAM.old);CAM.old=null}CAM.at=null};
 async function openCam(){
  if(!navigator.mediaDevices||!navigator.mediaDevices.getUserMedia){camBack();$('cam').click();return}
  let s;try{s=await navigator.mediaDevices.getUserMedia({audio:false,video:{facingMode:{ideal:'environment'},width:{ideal:2560},height:{ideal:1920}}})}
  catch(e){camBack();toast('No pude abrir la cámara aquí. Usaré la del teléfono.');$('cam').click();return}
- CAM.stream=s;CAM.n=0;CAM.q=null;const v=$('cvid');v.srcObject=s;await v.play().catch(()=>{});
- $('camv').classList.remove('hide');camMode(CAM.mode);camCount();
- const tr=s.getVideoTracks()[0],cp=tr.getCapabilities?tr.getCapabilities():{};$('cflash').style.visibility=cp.torch?'visible':'hidden';$('cflash').classList.remove('on');
- clearInterval(CAM.timer);CAM.timer=setInterval(camLive,600)}
-function closeCam(){camBack();clearInterval(CAM.timer);if(CAM.stream)CAM.stream.getTracks().forEach(t=>t.stop());CAM.stream=null;$('cvid').srcObject=null;$('camv').classList.add('hide');draw()}
+ CAM.stream=s;CAM.n=0;CAM.q=null;CAM.stable=0;CAM.need=null;const v=$('cvid');v.srcObject=s;await v.play().catch(()=>{});
+ $('camv').classList.remove('hide');$('cset').classList.add('hide');camMode(CAM.mode);camKind(idMode?'id':CAM.sign?'sign':'scan');camCount();camApply();
+ const tr=s.getVideoTracks()[0],cp=tr.getCapabilities?tr.getCapabilities():{};$('cflash').classList.toggle('off',!cp.torch);$('cflash').classList.remove('on');
+ $('cthumb').style.visibility='hidden';clearInterval(CAM.timer);CAM.timer=setInterval(camLive,450)}
+function closeCam(){camBack();clearInterval(CAM.timer);if(CAM.stream)CAM.stream.getTracks().forEach(t=>t.stop());CAM.stream=null;$('cvid').srcObject=null;$('camv').classList.add('hide');removeEventListener('deviceorientation',camLevel);draw()}
 function camMode(m){CAM.mode=m;document.querySelectorAll('#cmodes button').forEach(b=>b.classList.toggle('on',b.dataset.m===m))}
+// Tipo de escaneo: cédula (frente y reverso en una hoja), documento normal o para firmar.
+function camKind(k){CAM.kind=k;idMode=k==='id';CAM.sign=k==='sign';document.querySelectorAll('#ckinds button').forEach(b=>b.classList.toggle('on',b.dataset.k===k));
+ $('cid').classList.toggle('on',k==='id');$('cidframe').classList.toggle('hide',k!=='id');
+ if(!pages.length)$('nm').value=(k==='id'?'Cédula ':k==='sign'?'Para firmar ':'Escaneo ')+today();
+ $('idn').textContent=k==='id'?'Agrega frente y reverso: irán en una sola hoja.':'';
+ if(k==='id')camMode('batch');camHint()}
 function camCount(){const b=$('cdone');b.textContent=CAM.n?`Listo (${CAM.n})`:'';b.style.visibility=CAM.n?'visible':'hidden'}
+function camHint(t){$('chint').textContent=t||(CAM.kind==='id'?(CAM.n%2?'Ahora el reverso de la cédula':'Pon el frente de la cédula dentro del marco'):'Buscando la hoja…')}
+function camApply(){$('cgrid').classList.toggle('hide',!CSET.grid);$('clevel').classList.toggle('hide',!CSET.level);
+ removeEventListener('deviceorientation',camLevel);if(CSET.level)addEventListener('deviceorientation',camLevel);
+ if(!CSET.crop){const o=$('cov');o.getContext('2d').clearRect(0,0,o.width,o.height)}setRows()}
+// Nivelador: la bolita se pone verde cuando el celular está derecho sobre la hoja.
+function camLevel(e){if(e.beta==null)return;const b=e.beta,g=e.gamma,dx=Math.max(-1,Math.min(1,g/20)),dy=Math.max(-1,Math.min(1,b/20)),ok=Math.abs(b)<4&&Math.abs(g)<4;
+ const d=$('clevel').firstElementChild;d.style.transform=`translate(${dx*26}px,${dy*26}px)`;$('clevel').classList.toggle('ok',ok)}
+// Sonido de foto.
+function camClick(){try{const A=camClick.a||(camClick.a=new(window.AudioContext||window.webkitAudioContext)()),n=A.sampleRate*.08,B=A.createBuffer(1,n,A.sampleRate),d=B.getChannelData(0);
+ for(let i=0;i<n;i++)d[i]=(Math.random()*2-1)*Math.pow(1-i/n,3);const s=A.createBufferSource();s.buffer=B;s.connect(A.destination);s.start()}catch(e){}}
 // Dónde se ve un punto de la foto dentro de la pantalla (se muestra la foto completa).
 function camMap(){const v=$('cvid'),W=v.clientWidth,H=v.clientHeight,s=Math.min(W/v.videoWidth,H/v.videoHeight);return{s,ox:(W-v.videoWidth*s)/2,oy:(H-v.videoHeight*s)/2,W,H}}
-function camLive(){const v=$('cvid');if(CAM.busy||!v.videoWidth)return;
+function camLive(){const v=$('cvid');if(CAM.busy||!v.videoWidth||!$('cset').classList.contains('hide'))return;
+ if(!CSET.crop&&!CSET.auto){CAM.q=null;camHint(CAM.kind==='id'?'':'Toca el botón para tomar la foto');return}
  const k=Math.min(1,480/Math.max(v.videoWidth,v.videoHeight)),c=document.createElement('canvas');c.width=Math.round(v.videoWidth*k);c.height=Math.round(v.videoHeight*k);
- c.getContext('2d').drawImage(v,0,0,c.width,c.height);const q=detectQuad(c);CAM.q=q?q.map(p=>[p[0]/k,p[1]/k]):null;
+ c.getContext('2d').drawImage(v,0,0,c.width,c.height);const q=detectQuad(c),prev=CAM.q;CAM.q=q?q.map(p=>[p[0]/k,p[1]/k]):null;
  const o=$('cov'),m=camMap();o.width=m.W;o.height=m.H;const x=o.getContext('2d');x.clearRect(0,0,m.W,m.H);
- $('chint').textContent=CAM.q?'Hoja detectada ✓  Toca el botón':'Acerca la hoja y ponla sobre un fondo oscuro';
- if(!CAM.q)return;x.beginPath();CAM.q.forEach((p,i)=>{const X=m.ox+p[0]*m.s,Y=m.oy+p[1]*m.s;i?x.lineTo(X,Y):x.moveTo(X,Y)});x.closePath();
- x.fillStyle='#a5b4fc33';x.fill();x.lineWidth=3;x.strokeStyle='#a5b4fc';x.stroke()}
+ // Captura automática: si la hoja se queda quieta un momento, toma la foto sola.
+ const tol=Math.max(v.videoWidth,v.videoHeight)*.025,still=CAM.q&&prev&&CAM.q.every((p,i)=>Math.hypot(p[0]-prev[i][0],p[1]-prev[i][1])<tol);
+ CAM.stable=still?CAM.stable+1:0;
+ // Después de una foto automática, espera a que cambies de página.
+ const SW=48,SH=64,SN=SW*SH,sg=document.createElement('canvas');sg.width=SW;sg.height=SH;sg.getContext('2d').drawImage(c,0,0,SW,SH);const sd=sg.getContext('2d').getImageData(0,0,SW,SH).data,sig=new Float32Array(SN);for(let i=0;i<SN;i++)sig[i]=(sd[i*4]+sd[i*4+1]+sd[i*4+2])/3;
+ if(CAM.need){let m=0;for(let i=0;i<SN;i++)m+=sig[i]-CAM.need.sig[i];m/=SN;let ch=0;for(let i=0;i<SN;i++)if(Math.abs(sig[i]-CAM.need.sig[i]-m)>18)ch++;
+  if(!CAM.q||ch>SN*.03||CAM.q.some((p,i)=>Math.hypot(p[0]-CAM.need.q[i][0],p[1]-CAM.need.q[i][1])>tol*2))CAM.need=null}
+ if(!CAM.q)camHint();else if(CSET.auto&&CAM.need)camHint('Listo ✓  Pon la siguiente página');else if(CSET.auto&&Date.now()>CAM.cool)camHint(CAM.stable>=1?'Quieto… tomando la foto':'Hoja detectada ✓  No te muevas');else camHint('Hoja detectada ✓  Toca el botón');
+ if(CAM.q&&CSET.crop){x.beginPath();CAM.q.forEach((p,i)=>{const X=m.ox+p[0]*m.s,Y=m.oy+p[1]*m.s;i?x.lineTo(X,Y):x.moveTo(X,Y)});x.closePath();
+  x.fillStyle='#a5b4fc33';x.fill();x.lineWidth=3;x.strokeStyle=CSET.auto&&CAM.stable>=1?'#4ade80':'#a5b4fc';x.stroke()}
+ if(CSET.auto&&!CAM.need&&CAM.stable>=3&&Date.now()>CAM.cool){CAM.stable=0;CAM.cool=Date.now()+1500;CAM.need={q:CAM.q,sig};camShot()}}
 async function camShot(){const v=$('cvid');if(CAM.busy||!v.videoWidth)return;CAM.busy=true;
  const c=document.createElement('canvas');c.width=v.videoWidth;c.height=v.videoHeight;c.getContext('2d').drawImage(v,0,0);
- const f=$('cflashfx');f.classList.remove('go');void f.offsetWidth;f.classList.add('go');
- try{const src=toCanvas(c,2600),ok=await addSrc(src,CAM.mode==='one');
+ const f=$('cflashfx');f.classList.remove('go');void f.offsetWidth;f.classList.add('go');if(CSET.sound)camClick();
+ try{const src=toCanvas(c,2600),ok=await addSrc(src,CAM.mode==='one',CSET.crop);
   if(ok&&CAM.at!=null){pages.splice(CAM.at,0,pages.pop());REV.i=CAM.at;CAM.old=null;CAM.at=null}else if(ok)REV.i=pages.length-1;
-  if(ok){CAM.n++;camCount();const t=$('cthumb');t.src=render(pages[REV.i],160).toDataURL('image/jpeg',.7);t.style.visibility='visible'}
-  if(CAM.mode==='one'&&ok){closeCam();openRev(REV.i)}}
+  if(ok){const p=pages[REV.i],b=p.warp||p.src;if(CSET.orient==='land'&&b.height>b.width)p.rot=3;else if(CSET.orient==='port'&&b.width>b.height)p.rot=1;
+   CAM.n++;camCount();camHint();const t=$('cthumb');t.src=render(p,160).toDataURL('image/jpeg',.7);t.style.visibility='visible'}
+  if(ok&&(CAM.mode==='one'||(CAM.kind==='id'&&CAM.n>=2))){closeCam();openRev(CAM.kind==='id'?pages.length-2:REV.i)}}
  finally{CAM.busy=false}}
+// --- Panel de ajustes ---
+const ROWS=[['auto','Captura automática'],['orient','Orientación'],['grid','Matriz'],['sound','Sonido'],['level','Nivelador'],['crop','Recorte automático']];
+const ORI=[['auto','Auto','<b>A</b>'],['land','Horizontal','▭'],['port','Vertical','▯']];
+function setRows(){$('csrows').innerHTML=ROWS.map(([k,n])=>k==='orient'
+ ?`<div class="csr"><div>${n}<small>${ORI.find(o=>o[0]===CSET.orient)[1]}</small></div><div class="cso">${ORI.map(o=>`<button data-o="${o[0]}" class="${CSET.orient===o[0]?'on':''}" aria-label="${o[1]}">${o[2]}</button>`).join('')}</div></div>`
+ :`<div class="csr" data-k="${k}"><div>${n}<small>${CSET[k]?'Activado':'Desactivado'}</small></div><span class="sw ${CSET[k]?'on':''}" role="switch" aria-checked="${!!CSET[k]}"></span></div>`).join('');
+ $('csrows').querySelectorAll('[data-k]').forEach(r=>r.onclick=()=>{const k=r.dataset.k;CSET[k]=!CSET[k];saveCset();CAM.stable=0;camApply()});
+ $('csrows').querySelectorAll('[data-o]').forEach(b=>b.onclick=()=>{CSET.orient=b.dataset.o;saveCset();setRows()})}
+$('cmore').onclick=()=>{setRows();$('cset').classList.remove('hide')};
+$('csx').onclick=()=>$('cset').classList.add('hide');
+$('csmore').onclick=async()=>{const v=await choose('Filtro para las fotos nuevas',FL.map(([k,n])=>[k,(k===$('flt').value?'✓ ':'')+n]));if(v){$('flt').value=v;toast('Filtro: '+FL.find(f=>f[0]===v)[1])}};
+// --- Botones ---
 $('cshot').onclick=camShot;
 $('cclose').onclick=closeCam;$('cdone').onclick=$('cthumb').onclick=()=>{const n=CAM.n;closeCam();if(n)openRev(pages.length-n)};
 document.querySelectorAll('#cmodes button').forEach(b=>b.onclick=()=>camMode(b.dataset.m));
+document.querySelectorAll('#ckinds button').forEach(b=>b.onclick=()=>camKind(b.dataset.k));
+$('cid').onclick=()=>camKind(CAM.kind==='id'?'scan':'id');
+$('cfx').onclick=$('csmore').onclick;
 $('cgal').onclick=()=>{closeCam();$('gal').click()};
-$('cflash').onclick=async()=>{const t=CAM.stream&&CAM.stream.getVideoTracks()[0];if(!t)return;const on=!$('cflash').classList.contains('on');
+$('cfile').onclick=()=>{closeCam();$('pdfIn').click()};
+$('ctools').onclick=()=>{closeCam();go('tools')};
+$('cflash').onclick=async()=>{const t=CAM.stream&&CAM.stream.getVideoTracks()[0];if(!t||$('cflash').classList.contains('off')){toast('Este teléfono no deja usar el flash aquí');return}const on=!$('cflash').classList.contains('on');
  try{await t.applyConstraints({advanced:[{torch:on}]});$('cflash').classList.toggle('on',on)}catch(e){toast('Este teléfono no deja usar el flash aquí')}};
 $('ccam').onclick=openCam;
 // ---------- Pantalla de revisión (después de tomar las fotos) ----------
@@ -702,7 +767,7 @@ $('mk').onclick=async()=>{
   const im=await doc.embedJpg(await(await jpg(render(p,1800))).arrayBuffer());
   doc.addPage([im.width,im.height]).drawImage(im,{x:0,y:0,width:im.width,height:im.height});
  }
- const d=await addDoc($('nm').value.trim()||'Escaneo',await doc.save());toast('Guardado en Documentos');openDoc(d);
+ const d=await addDoc($('nm').value.trim()||'Escaneo',await doc.save());toast('Guardado en Documentos');await openDoc(d);if(CAM.sign){CAM.sign=false;startEdit('sg')}
 };
 
 // ---------- Visor (scroll continuo + pellizco) ----------
