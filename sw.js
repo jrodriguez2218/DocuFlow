@@ -1,5 +1,5 @@
 // Guarda la app y sus librerías para que funcione sin internet.
-const CACHE = 'docuflow-v8';
+const CACHE = 'docuflow-v9';
 const CORE = ['./', './index.html', './manifest.json', './icon.svg', './icon-192.png', './icon-512.png'];
 const LIBS = [
   'https://cdnjs.cloudflare.com/ajax/libs/pdf.js/2.16.105/pdf.min.js',
